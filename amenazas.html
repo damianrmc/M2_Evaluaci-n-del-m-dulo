@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amenazas Comunes - Ciberseguridad Hoy</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="index.html">Ciber Seguridad</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+                        <li class="nav-item"><a class="nav-link active" aria-current="page" href="amenazas.html">Amenazas Comunes</a></li>
+                        <li class="nav-item"><a class="nav-link" href="consejos.html">Consejos de Seguridad</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container my-5">
+        <section class="text-center mb-5">
+            <h1 class="display-5 text-danger">Conoce las Amenazas Comunes</h1>
+            <p class="lead">Identificar los ataques es el primer paso para protegerte.</p>
+        </section>
+
+        <section class="row mb-5">
+            <div class="col-md-6 col-lg-3 mb-4">
+                <article class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h4 class="card-title text-primary">Phishing</h4>
+                        <p class="card-text">Intento fraudulento de obtener información sensible (contraseñas, tarjetas) haciéndose pasar por una entidad de confianza.</p>
+                        <button class="btn btn-sm btn-outline-primary ver-detalles" data-target="#detallesPhishing">Ver Prevención</button>
+                        <div id="detallesPhishing" class="detalles-ocultos mt-3" style="display: none;">
+                            <small class="text-muted">Prevención: Siempre verifica el remitente y nunca hagas clic en enlaces sospechosos sin verificar la URL.</small>
+                        </div>
+                    </div>
+                </article>
+            </div>
+            <div class="col-md-6 col-lg-3 mb-4">
+                <article class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h4 class="card-title text-danger">Ransomware</h4>
+                        <p class="card-text">Tipo de malware que cifra los archivos de la víctima, exigiendo un rescate (ransom) para restaurar el acceso.</p>
+                        <button class="btn btn-sm btn-outline-danger ver-detalles" data-target="#detallesRansomware">Ver Prevención</button>
+                        <div id="detallesRansomware" class="detalles-ocultos mt-3" style="display: none;">
+                            <small class="text-muted">Prevención: Realiza copias de seguridad periódicas y no abras archivos ejecutables (.exe) de fuentes no confiables.</small>
+                        </div>
+                    </div>
+                </article>
+            </div>
+            <div class="col-md-6 col-lg-3 mb-4">
+                <article class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h4 class="card-title text-success">Malware</h4>
+                        <p class="card-text">Término genérico para software malicioso, incluyendo virus, troyanos y spyware, diseñado para dañar o explotar un sistema.</p>
+                        <button class="btn btn-sm btn-outline-success ver-detalles" data-target="#detallesMalware">Ver Prevención</button>
+                        <div id="detallesMalware" class="detalles-ocultos mt-3" style="display: none;">
+                            <small class="text-muted">Prevención: Usa un antivirus actualizado y descarga software solo de sitios oficiales.</small>
+                        </div>
+                    </div>
+                </article>
+            </div>
+            <div class="col-md-6 col-lg-3 mb-4">
+                <article class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h4 class="card-title text-warning">Ataques DDoS</h4>
+                        <p class="card-text">Agotamiento de recursos de un servidor, red o aplicación enviando tráfico masivo desde múltiples fuentes comprometidas.</p>
+                        <button class="btn btn-sm btn-outline-warning ver-detalles" data-target="#detallesDDoS">Ver Prevención</button>
+                        <div id="detallesDDoS" class="detalles-ocultos mt-3" style="display: none;">
+                            <small class="text-muted">Prevención: Usa servicios de mitigación especializados (CDN o servicios en la nube).</small>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+        
+        <section>
+            <h2 class="text-center mb-4">Ejemplos de Casos Reales</h2>
+            <div class="accordion" id="casosRealesAccordion">
+                
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingOne">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="false" aria-controls="collapseOne">
+                            Caso 1: El Fraude de Correo Electrónico (Phishing)
+                        </button>
+                    </h2>
+                    <div id="collapseOne" class="accordion-collapse collapse" aria-labelledby="headingOne" data-bs-parent="#casosRealesAccordion">
+                        <div class="accordion-body">
+                            En 2020, un ataque de phishing dirigido a empleados de Twitter permitió a los atacantes acceder a cuentas de alto perfil (políticos, empresarios) y publicar mensajes fraudulentos pidiendo Bitcoin. El ataque explotó la confianza y el acceso interno.
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingTwo">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                            Caso 2: El Ataque a Colonial Pipeline (Ransomware)
+                        </button>
+                    </h2>
+                    <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#casosRealesAccordion">
+                        <div class="accordion-body">
+                            En 2021, la empresa Colonial Pipeline en EE. UU. fue paralizada por un ataque de **ransomware** conocido como DarkSide. Tuvieron que pagar un rescate millonario para restaurar sus sistemas. Este incidente demostró el impacto del ransomware en la infraestructura crítica.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-dark text-white text-center py-3 mt-5">
+        <p>&copy; Damián Martínez Carrasco Evaluacion de modulo 2</p>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+
+</body>
+</html>
